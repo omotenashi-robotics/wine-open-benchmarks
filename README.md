@@ -14,6 +14,11 @@
 - **ワイン裏ラベル・国内主要30インポーター（リーファー定温輸送）図鑑**: [https://homewine.jp/store/importers/](https://homewine.jp/store/importers/)
 - **ラベル撮影で相場・輸入元がわかる「AIワインソムリエ」**: [https://homewine.jp/store/scan/](https://homewine.jp/store/scan/)
 - **無料CBT一次試験 一問一答Webドリル（全1,000問・登録不要）**: [https://homewine.jp/academy/drill/](https://homewine.jp/academy/drill/)
+- **Hugging Face Datasets ミラー**: [https://huggingface.co/datasets/omotenashi-robotics/wine-open-benchmarks](https://huggingface.co/datasets/omotenashi-robotics/wine-open-benchmarks)
+- **技術アーキテクチャ解説記事**:
+  - Zenn: [WordPressを廃止しCloudflare Pages＋第3正規化JSON(28KB)で1,140頁のワイン図鑑を高速化した設計](https://zenn.dev/omotenashi_r/articles/54dd734fd7dfc3)
+  - Qiita: [ワインの「裏ラベル（輸入元）」をマルチモーダルAIで構造化解析し、5軸味覚ベクトルで和食100皿と照合するWeb基盤の設計](https://qiita.com/omotenashi_r/items/2fffb0c454c21769b36d)
+  - DEV.to (EN): [Replacing WordPress with Cloudflare Pages & 28KB 3NF Columnar JSON: Engineering a 1,140-Page Wine Knowledge Graph](https://dev.to/omotenashi_robotics/replacing-wordpress-with-cloudflare-pages-28kb-3nf-columnar-json-engineering-a-1140-page-wine-169h)
 
 ---
 
