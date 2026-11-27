@@ -19,6 +19,7 @@
   - Zenn: [WordPressを廃止しCloudflare Pages＋第3正規化JSON(28KB)で1,140頁のワイン図鑑を高速化した設計](https://zenn.dev/omotenashi_r/articles/54dd734fd7dfc3)
   - Qiita: [ワインの「裏ラベル（輸入元）」をマルチモーダルAIで構造化解析し、5軸味覚ベクトルで和食100皿と照合するWeb基盤の設計](https://qiita.com/omotenashi_r/items/2fffb0c454c21769b36d)
   - DEV.to (EN): [Replacing WordPress with Cloudflare Pages & 28KB 3NF Columnar JSON: Engineering a 1,140-Page Wine Knowledge Graph](https://dev.to/omotenashi_robotics/replacing-wordpress-with-cloudflare-pages-28kb-3nf-columnar-json-engineering-a-1140-page-wine-169h)
+  - Docswell (Slides): [WordPress脱却×Cloudflareエッジ×マルチモーダルAIによるワイン構造化DB＆ラベル解析基盤の設計](https://www.docswell.com/s/omotenashi_r/5E1G3D-2026-11-27-154855)
 
 ---
 
